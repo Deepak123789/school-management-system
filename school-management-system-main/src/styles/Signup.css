@@ -1,0 +1,97 @@
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #1e3c72, #2a5298);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.signup-card {
+  width: 900px;
+  height: 620px;
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.signup-left {
+  flex: 1;
+  background: linear-gradient(160deg, #2a5298, #1e3c72);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-left h1 {
+  font-size: 32px;
+}
+
+.signup-left p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.signup-right {
+  flex: 1.4;
+  padding: 40px;
+}
+
+.signup-right h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.signup-right input,
+.signup-right select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.signup-right button {
+  width: 100%;
+  padding: 12px;
+  background: #1e3c72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.signup-right button:hover {
+  background: #16325c;
+}
+
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link span {
+  color: #1e3c72;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.error-text {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.success-text {
+  color: green;
+  margin-bottom: 10px;
+}
